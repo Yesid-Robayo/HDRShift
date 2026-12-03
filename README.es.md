@@ -172,7 +172,8 @@ juego desde otra carpeta y la espera antes de abrirla. Sube la espera si el jueg
 monitor termine de cambiar.
 
 Tus datos están en `%APPDATA%\HDRShift`: `config.json` (apps y ajustes), `ledger.json` (lo que queda por restaurar),
-`status.json` (lo que muestra la ventana) y `hdrshift.log`.
+`status.json` (lo que muestra la ventana), `hdrshift.log` y `hdrshift-report.log` (la copia limpia del log para un
+reporte).
 
 ## ❓ Preguntas frecuentes
 
@@ -258,8 +259,8 @@ apps. **El servidor está en inglés.**
 
 - **Pide ayuda** en `#apps-help`.
 - **Reporta un fallo** en `#bug-reports`: el botón **Report a bug** (o `/bug`) abre un formulario donde eliges HDRShift
-  y adjuntas `hdrshift.log`. En la app, **Ajustes → Datos y diagnóstico → Reportar en Discord** abre el servidor y la
-  carpeta del log.
+  y adjuntas `hdrshift-report.log`. En la app, **Ajustes → Datos y diagnóstico → Reportar en Discord** abre el servidor
+  y prepara ese archivo, una copia de tu log sin datos personales, ya seleccionado en su carpeta.
 - **Entérate de las versiones nuevas** en cuanto salen.
 
 ## ☕ Apoya el proyecto

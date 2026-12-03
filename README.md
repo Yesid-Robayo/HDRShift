@@ -171,7 +171,8 @@ from a different folder, and the wait before opening it. Raise the wait if the g
 finishes switching.
 
 Your data is in `%APPDATA%\HDRShift`: `config.json` (apps and settings), `ledger.json` (what's left to restore),
-`status.json` (what the window shows) and `hdrshift.log`.
+`status.json` (what the window shows), `hdrshift.log` and `hdrshift-report.log` (the clean copy of the log for a
+report).
 
 ## ❓ FAQ
 
@@ -255,8 +256,8 @@ HDRShift has a place on Discord: **[Yesid's Workshop](https://discord.gg/xAa9xr9
 
 - **Ask for help** in `#apps-help`.
 - **Report a bug** in `#bug-reports`: the **Report a bug** button (or `/bug`) opens a form where you pick HDRShift and
-  attach `hdrshift.log`. In the app, **Settings → Data and diagnostics → Report on Discord** opens the server and the
-  folder with the log.
+  attach `hdrshift-report.log`. In the app, **Settings → Data and diagnostics → Report on Discord** opens the server and
+  prepares that file, a copy of your log with no personal data, already selected in its folder.
 - **Hear about new versions** as soon as they come out.
 
 ## ☕ Support the project

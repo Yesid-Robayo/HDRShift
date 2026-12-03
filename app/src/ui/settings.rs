@@ -199,20 +199,30 @@ impl Settings {
             widgets::muted(
                 ui,
                 tr(
-                    "Si algo falla, repórtalo en el formulario de #bug-reports (servidor en inglés) y adjunta hdrshift.log.",
-                    "If something fails, report it with the #bug-reports form and attach hdrshift.log.",
+                    "Si algo falla, repórtalo en el formulario de #bug-reports (servidor en inglés) y adjunta hdrshift-report.log: el botón de abajo lo prepara, una copia de tu log sin datos personales.",
+                    "If something fails, report it with the #bug-reports form and attach hdrshift-report.log: the button below prepares it, a copy of your log with no personal data.",
                 ),
             );
             if discord::banner(
                 ui,
                 tr("Reportar en Discord", "Report on Discord"),
-                Some(tr("Abre el servidor y la carpeta de tu log", "Opens the server and the folder with your log")),
+                Some(tr(
+                    "Abre el servidor y prepara la copia limpia de tu log",
+                    "Opens the server and prepares the clean copy of your log",
+                )),
                 ui.available_width(),
             )
             .clicked()
             {
                 ipc::open_external(hdrshift_core::DISCORD_URL);
-                ipc::reveal(&paths::log_file());
+                match log::report_copy() {
+                    Ok(report) => ipc::reveal(&report),
+                    Err(e) => {
+                        // el log ya se escribe limpio: si la copia falla, se muestra el log
+                        log::error(&format!("no se pudo preparar hdrshift-report.log: {e}"));
+                        ipc::reveal(&paths::log_file());
+                    }
+                }
             }
             if self.portable {
                 widgets::muted(

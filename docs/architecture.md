@@ -103,7 +103,8 @@ Everything is in `%APPDATA%\HDRShift`, or in `HDRShiftData` next to the exe in p
 | `config.json` | Apps and settings. Written by the window. |
 | `ledger.json` | The debt and the active sessions. It only exists while there's something to restore or watch. |
 | `status.json` | What the service publishes for the window. |
-| `hdrshift.log` | The log. |
+| `hdrshift.log` | The log, cleaned of personal data line by line before it's written. |
+| `hdrshift-report.log` | Clean copy of the current and previous log, prepared by **Report on Discord**. |
 
 Files are written atomically (temporary file + rename).
 
@@ -213,7 +214,8 @@ Todo está en `%APPDATA%\HDRShift`, o en `HDRShiftData` junto al exe en modo por
 | `config.json` | Apps y ajustes. Lo escribe la ventana. |
 | `ledger.json` | La deuda y las sesiones activas. Solo existe mientras hay algo que restaurar o vigilar. |
 | `status.json` | Lo que publica el servicio para la ventana. |
-| `hdrshift.log` | El log. |
+| `hdrshift.log` | El log, sin datos personales: cada línea se limpia antes de escribirse. |
+| `hdrshift-report.log` | Copia limpia del log actual y el anterior, que prepara **Reportar en Discord**. |
 
 Los archivos se escriben de forma atómica (temporal + renombrar).
 

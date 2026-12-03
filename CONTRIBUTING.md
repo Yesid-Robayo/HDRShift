@@ -12,7 +12,8 @@ What does help a lot:
 - **Telling which monitors work** or don't, with the "Monitor report" template: the model, your Windows version and how it
   connects.
 - **Reporting bugs** on [Discord](https://discord.gg/xAa9xr9P8h), with the `#bug-reports` form: what happened, how to
-  reproduce it, the version and your `hdrshift.log` (`%APPDATA%\HDRShift\hdrshift.log`).
+  reproduce it, the version and your `hdrshift-report.log`, the clean copy of the log that **Report on Discord** prepares
+  (or `hdrshift.log`, in `%APPDATA%\HDRShift`).
 - **Suggesting ideas** in an *issue*.
 - **Security problems**: not in an *issue*; see [SECURITY.md](SECURITY.md).
 
@@ -28,7 +29,8 @@ Lo que sí ayuda mucho:
 - **Contar qué monitores funcionan** o no, con la plantilla "Informe de monitor": el modelo, tu versión de Windows y cómo se
   conecta.
 - **Avisar de errores** en [Discord](https://discord.gg/xAa9xr9P8h) (en inglés), con el formulario de `#bug-reports`:
-  qué pasó, cómo repetirlo, la versión y tu `hdrshift.log` (`%APPDATA%\HDRShift\hdrshift.log`).
+  qué pasó, cómo repetirlo, la versión y tu `hdrshift-report.log`, la copia limpia del log que prepara **Reportar en
+  Discord** (o `hdrshift.log`, en `%APPDATA%\HDRShift`).
 - **Proponer ideas** en un *issue*.
 - **Problemas de seguridad**: no en un *issue*; mira [SECURITY.md](SECURITY.md).
 

@@ -151,6 +151,29 @@ pub fn run() {
     }
 }
 
+/// Monitores al arrancar, para diagnosticar: nombre, si admite HDR y si lo tiene encendido. Solo el nombre
+/// que da Windows; la ruta del dispositivo no se escribe.
+fn log_displays() {
+    match SystemDisplays.list() {
+        Ok(list) if list.is_empty() => log::info("monitores: ninguno activo"),
+        Ok(list) => {
+            let described: Vec<String> = list
+                .iter()
+                .map(|d| {
+                    let hdr = match (d.supports_hdr, d.hdr_on) {
+                        (false, _) => "sin HDR",
+                        (true, true) => "HDR encendido",
+                        (true, false) => "HDR apagado",
+                    };
+                    format!("{} ({hdr})", d.name)
+                })
+                .collect();
+            log::info(&format!("monitores: {}", described.join(", ")));
+        }
+        Err(code) => log::warn(&format!("no se pudieron leer los monitores: código {code}")),
+    }
+}
+
 /// `--recover`: restaura lo que quedó pendiente y sale, sin mostrar nada. Si no puede, por ejemplo
 /// porque la pantalla aún no está lista, sigue como servicio: lo reintenta y atiende los accesos directos.
 pub fn recover() {
@@ -173,6 +196,7 @@ fn taskbar_is_light() -> bool {
 
 fn serve(_instance: Instance, first: Option<Command>) {
     log::init("servicio");
+    log_displays();
     let cfg = Config::try_load();
     // por si el exe cambió de carpeta; con un archivo ilegible no se sabe qué eligió el usuario
     if let Some(cfg) = &cfg {

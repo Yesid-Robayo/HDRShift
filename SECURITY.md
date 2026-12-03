@@ -34,8 +34,11 @@ Only the latest version published in *Releases* receives fixes.
   or Ko-fi, only open your browser when you click them.
 - **A broken file isn't lost**: if `config.json` can't be read, it's first copied to `config.bad.json`. The program and
   arguments in it are run as they are, so treat that file like a shortcut.
-- **The log has no personal data**: no PC or Windows user name, no paths. It does include the names you gave your apps and
-  your monitor's model.
+- **The log has no personal data**: each line is cleaned before it's written. User folders, your Windows user
+  name and PC name (even on their own), IP addresses other than 127.0.0.1, emails, MAC addresses and serial numbers
+  become marks such as `<user>` or `<ip>`. **Report on Discord** prepares `hdrshift-report.log`, a copy cleaned again
+  line by line, so lines written by an earlier version are covered too. It does include the names you
+  gave your apps and your monitor's model.
 - **Releases are built by GitHub Actions** from this repository's code, with a published SHA256 and a provenance attestation
   you can verify (see the README). Dependencies are locked in `Cargo.lock` with their checksums.
 
@@ -78,8 +81,11 @@ Solo la última versión publicada en *Releases* recibe arreglos.
   Ko-fi, solo abren tu navegador cuando los pulsas.
 - **Un archivo dañado no se pierde**: si `config.json` no se puede leer, antes se copia a `config.bad.json`. El programa y los
   argumentos que contiene se ejecutan tal cual, así que trata ese archivo como a un acceso directo.
-- **El log no tiene datos personales**: ni nombre del PC o del usuario de Windows, ni rutas. Sí incluye los nombres que les
-  pusiste a tus apps y el modelo de tu monitor.
+- **El log no tiene datos personales**: cada línea se limpia antes de escribirse. Las carpetas de usuario, tu nombre
+  de usuario de Windows y el del PC (aunque salgan sueltos), las IP salvo 127.0.0.1, los correos, las MAC y los
+  números de serie se cambian por marcas como `<user>` o `<ip>`. **Reportar en Discord** prepara
+  `hdrshift-report.log`, una copia limpiada otra vez línea a línea, así que también cubre lo que escribió una versión
+  anterior. Sí incluye los nombres que les pusiste a tus apps y el modelo de tu monitor.
 - **Las versiones las compila GitHub Actions** desde el código de este repositorio, con un SHA256 publicado y una atestación
   de origen verificable (mira el README). Las dependencias están fijadas en `Cargo.lock` con sus sumas de comprobación.
 

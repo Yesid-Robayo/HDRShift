@@ -35,4 +35,4 @@ body:
     id: notes
     attributes:
       label: Notas / Notes
-      description: Qué pasó, y hdrshift.log si algo falló. / What happened, and hdrshift.log if something failed.
+      description: Qué pasó, y hdrshift-report.log si algo falló (lo prepara Reportar en Discord). / What happened, and hdrshift-report.log if something failed (Report on Discord prepares it).

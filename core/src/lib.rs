@@ -13,6 +13,7 @@ pub mod ledger;
 pub mod log;
 pub mod paths;
 pub mod recovery;
+pub mod redact;
 pub mod registry;
 pub mod session;
 pub mod shortcut;
