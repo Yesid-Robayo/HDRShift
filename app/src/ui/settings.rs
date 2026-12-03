@@ -10,7 +10,7 @@ use hdrshift_core::paths;
 use hdrshift_core::{log, recovery, trf};
 
 use super::theme::{self, c};
-use super::{Nav, dialogs, editor, widgets};
+use super::{Nav, dialogs, discord, editor, widgets};
 use crate::ipc;
 
 pub struct Settings {
@@ -199,10 +199,21 @@ impl Settings {
             widgets::muted(
                 ui,
                 tr(
-                    "Si algo falla, adjunta hdrshift.log en un issue de GitHub.",
-                    "If something fails, attach hdrshift.log to a GitHub issue.",
+                    "Si algo falla, repórtalo en el formulario de #bug-reports (servidor en inglés) y adjunta hdrshift.log.",
+                    "If something fails, report it with the #bug-reports form and attach hdrshift.log.",
                 ),
             );
+            if discord::banner(
+                ui,
+                tr("Reportar en Discord", "Report on Discord"),
+                Some(tr("Abre el servidor y la carpeta de tu log", "Opens the server and the folder with your log")),
+                ui.available_width(),
+            )
+            .clicked()
+            {
+                ipc::open_external(hdrshift_core::DISCORD_URL);
+                ipc::reveal(&paths::log_file());
+            }
             if self.portable {
                 widgets::muted(
                     ui,
@@ -253,6 +264,17 @@ impl Settings {
                     ipc::open_external(hdrshift_core::KOFI_URL);
                 }
             });
+            ui.add_space(4.0);
+            if discord::banner(
+                ui,
+                tr("Únete al Discord", "Join the Discord"),
+                Some(tr("Ayuda y aviso de cada versión · en inglés", "Help and a ping for every new version")),
+                ui.available_width(),
+            )
+            .clicked()
+            {
+                ipc::open_external(hdrshift_core::DISCORD_URL);
+            }
         });
     }
 

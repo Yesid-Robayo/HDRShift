@@ -7,6 +7,16 @@ notas en inglés y en español y su SHA256 en [Releases](https://github.com/Yesi
 
 Al publicar una versión nueva, se añade aquí arriba con lo mismo que sus notas.
 
+## 0.2.0
+
+- **Servidor de Discord.** HDRShift ya tiene un sitio en **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, el
+  servidor de Discord de todas mis apps, para pedir ayuda, reportar fallos y enterarte de las versiones nuevas. El
+  servidor está en inglés. Los fallos ahora se reportan allí, con el formulario de `#bug-reports`.
+- **Reporta un problema desde la app.** **Ajustes → Datos y diagnóstico** tiene un cartel **Reportar en Discord**, que
+  abre el servidor y la carpeta con `hdrshift.log` ya seleccionado para adjuntarlo en el formulario. **Acerca de** tiene
+  un cartel **Únete al Discord**.
+- **Solo abre enlaces.** La app abre la invitación en tu navegador y no envía nada a Discord.
+
 ## 0.1.0
 
 Primera versión. Es un proyecto personal en beta: **se usa bajo tu propio riesgo** y puede que no funcione con tu monitor.

@@ -4,12 +4,13 @@
 
 **HDR automático para cada app en Windows: se enciende al abrir un juego y vuelve como estaba al cerrarlo.**
 
-![Versión](https://img.shields.io/badge/versión-0.1.0-0e7fc9)
+![Versión](https://img.shields.io/badge/versión-0.2.0-0e7fc9)
 ![Estado](https://img.shields.io/badge/estado-beta-f0c86a)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%20%7C%2011-2f5fb3)
 ![Tamaño](https://img.shields.io/badge/tamaño-~5%20MB%2C%20sin%20runtime-0b4f9e)
 ![Idiomas](https://img.shields.io/badge/idiomas-english%20%7C%20español-12b5cb)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-apoya%20el%20proyecto-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/yesidrobayo)
+[![Discord](https://img.shields.io/badge/Discord-%C3%BAnete%20al%20servidor-5865F2?logo=discord&logoColor=white)](https://discord.gg/xAa9xr9P8h)
 
 [English](README.md) · **Español** · [Cambios por versión](CHANGELOG.es.md)
 
@@ -20,7 +21,7 @@
 
 > [!WARNING]
 > **Gratis y de código abierto, sin garantía.** HDRShift lo hace una sola persona y se ofrece tal cual: puede que no funcione con tu
-> monitor. Si tienes algún problema, abre un [*issue*](https://github.com/Yesid-Robayo/HDRShift/issues) y trato de ayudarte.
+> monitor. Si tienes algún problema, cuéntamelo en [Discord](https://discord.gg/xAa9xr9P8h) (en inglés) y trato de ayudarte.
 >
 > **Beta.** Se ha probado en un solo monitor (mira el [estado de las pruebas](#-estado-de-las-pruebas)).
 
@@ -44,6 +45,7 @@ vuelve como estaba, y si ya estaba encendido, HDRShift no lo toca.
 - [Tecnología](#-tecnología)
 - [Desarrollo](#-desarrollo)
 - [Créditos](#-créditos)
+- [Comunidad](#-comunidad)
 - [Apoya el proyecto](#-apoya-el-proyecto)
 - [Licencia y contribuciones](#-licencia-y-contribuciones)
 
@@ -249,6 +251,17 @@ depuración, `HDRSHIFT_DEMO` (`on`, `off`, `edit`, `settings`, `welcome`) abre u
   Sus nombres pertenecen a sus dueños.
 - **Uso de IA:** esta app se desarrolló con ayuda de herramientas de IA.
 
+## 💬 Comunidad
+
+HDRShift tiene un sitio en Discord: **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, el servidor de todas mis
+apps. **El servidor está en inglés.**
+
+- **Pide ayuda** en `#apps-help`.
+- **Reporta un fallo** en `#bug-reports`: el botón **Report a bug** (o `/bug`) abre un formulario donde eliges HDRShift
+  y adjuntas `hdrshift.log`. En la app, **Ajustes → Datos y diagnóstico → Reportar en Discord** abre el servidor y la
+  carpeta del log.
+- **Entérate de las versiones nuevas** en cuanto salen.
+
 ## ☕ Apoya el proyecto
 
 HDRShift es gratis y lo hace una sola persona. Si te gusta y quieres apoyarlo, puedes invitarme a un café en
@@ -260,6 +273,7 @@ HDRShift es gratis y lo hace una sola persona. Si te gusta y quieres apoyarlo, p
 
 - HDRShift tiene licencia **[MIT](LICENSE)**. Se ofrece **tal cual, sin ninguna garantía**.
 - Lo hace una sola persona: no hay compromiso de soporte, y los *issues* se responden cuando hay tiempo.
-- **No se aceptan *pull requests*** (se cierran automáticamente). Los errores, las ideas y los informes de monitores van en un
-  *issue*; mira [CONTRIBUTING.md](CONTRIBUTING.md).
+- **No se aceptan *pull requests*** (se cierran automáticamente). Los errores van a
+  [Discord](https://discord.gg/xAa9xr9P8h); las ideas y los informes de monitores, en un *issue*. Mira
+  [CONTRIBUTING.md](CONTRIBUTING.md).
 - Los problemas de seguridad se avisan en privado: [SECURITY.md](SECURITY.md).

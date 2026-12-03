@@ -833,18 +833,19 @@ dependencies = [
 
 [[package]]
 name = "hdrshift"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "eframe",
  "embed-resource",
  "hdrshift-core",
+ "png",
  "raw-window-handle",
  "windows-sys 0.61.2",
 ]
 
 [[package]]
 name = "hdrshift-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "serde_json",

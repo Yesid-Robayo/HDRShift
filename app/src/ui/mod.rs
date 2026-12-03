@@ -3,6 +3,7 @@
 #[cfg(debug_assertions)]
 mod demo;
 mod dialogs;
+mod discord;
 mod editor;
 mod exe_icons;
 mod settings;

@@ -7,6 +7,16 @@ and Spanish and their SHA256 in [Releases](https://github.com/Yesid-Robayo/HDRSh
 
 When a new version is published, it's added at the top with the same content as its release notes.
 
+## 0.2.0
+
+- **A Discord server.** HDRShift now has a place on **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, the Discord
+  server for all my apps, to ask for help, report bugs and hear about new versions. Bugs are now reported there, with
+  the `#bug-reports` form.
+- **Report a problem from the app.** **Settings → Data and diagnostics** has a **Report on Discord** banner, which opens
+  the server and the folder with `hdrshift.log` already selected so you can attach it to the form. **About** has a
+  **Join the Discord** banner.
+- **It only opens links.** The app opens the invitation in your browser and sends nothing to Discord.
+
 ## 0.1.0
 
 First version. It's a personal project in beta: **you use it at your own risk** and it may not work with your monitor.
